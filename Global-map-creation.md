@@ -2,7 +2,7 @@
 Here we report the commands on how to create an occupancy grid usable for global planning starting from a `*.pcd` file created by the SLAM pipeline.
 Notice that this pipeline is not fully automated yet, as some manual tuning and post-processing is necessary.
 
-# Commands
+# Pipeline
 A script to generate a global map from a `*.pcd` file is given in this repository (in `smb_path_planner/smb_navigation/script`). 
 
 To generate a global map usable by `move_base`, follow these steps:
