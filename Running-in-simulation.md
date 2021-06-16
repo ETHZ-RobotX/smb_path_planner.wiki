@@ -1,3 +1,5 @@
+**Note**: Here, the instructions on how to run the path planner in simulation are given. Notice that these instructions show the basic usage of the planner.  
+
 First, Navigate to you catkin workspace and source it. Then, start the simulation in Gazebo and RViz, by running:
 ```
 $ roslaunch smb_gazebo sim.launch
