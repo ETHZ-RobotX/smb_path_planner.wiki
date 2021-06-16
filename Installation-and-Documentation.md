@@ -8,6 +8,11 @@ $ sudo apt install ros-noetic-octomap-ros ros-noetic-octomap-server ros-noetic-p
 Then follow the instructions [here](https://github.com/ETHZ-RobotX/SMB_dev) to set up the simulation. Then, to build the planner:
 ```
 $ catkin build smb_path_planner
+```   
+### Troubleshooting
+If there are problems due to linking against `pthread` or `boost`, build with following command:
+```
+$ catkin build smb_path_planner --cmake-args -DBUILD_SHARED_LIBS=ON
 ```
 
 ## Additional documentation
