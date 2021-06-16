@@ -3,7 +3,7 @@ Here we report all the main commands to run the planner with different configura
 
 **Note**: These commands can be used both in simulation (with the flag `sim:=true`) and on the real SMB; combinations of the following commands can also be used.
 
-To use the `move_base` global planner, run this launch file: `navigate_2d.launch`.
+**Note**: To use the `move_base` global planner instead of the OMPL-based planner, use this launch file: `navigate_2d.launch`.
 
 # Main Commands
 ## Run planner in simulation
