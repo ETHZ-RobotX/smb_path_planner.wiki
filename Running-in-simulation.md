@@ -19,7 +19,7 @@ It is now time to give a goal to the planner. To send a global goal position the
 * Publish directly on the topic `/move_base_simple/goal`.  
 
 # Advanced usage
-In the following, additional features of the path planner are introduced. Notice that all these features are supported both in the case of the OMPL-based global planner and the global planner from `move_base`.
+In the following, additional features of the path planner are introduced. Notice that all these features are supported both in the case of the OMPL-based global planner and the global planner from `move_base`. They can also be used both in simulation and with the real robot.
 
 ## Specification of reference frames
 To use reference frames for planning that are different from the default ones, you need to specify them when launching the planner.  
