@@ -18,6 +18,11 @@ It is now time to give a goal to the planner. To send a global goal position the
 * Use RViz direcly by using the button `2D Nav Goal` and setting the goal pose;
 * Publish directly on the topic `/move_base_simple/goal`.  
 
+# Tuning
+It is possible to change some of the parameters online by using the `rqt_reconfigure` tool (`$ rosrun rqt_reconfigure rqt_reconfigure`), such as:
+- Local planner parameters (e.g. robot velocity and acceleration);
+- Global / Local costmaps (e.g. activate / deactivate layers).
+
 # Advanced usage
 In the following, additional features of the path planner are introduced. Notice that all these features are supported both in the case of the OMPL-based global planner and the global planner from `move_base`. They can also be used both in simulation and with the real robot.
 
