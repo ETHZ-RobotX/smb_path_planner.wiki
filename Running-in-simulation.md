@@ -26,6 +26,18 @@ It is possible to change some of the parameters online by using the `rqt_reconfi
 # Advanced usage
 In the following, additional features of the path planner are introduced. Notice that all these features are supported both in the case of the OMPL-based global planner and the global planner from `move_base`. They can also be used both in simulation and with the real robot.
 
+## Specification of odometry topic
+To use a different odometry topic than the default one, you need to specify it when launching the planner.
+There are two options:
+1. Edit the launch file;
+2. Specify the reference frames from command line.
+
+For example, if the odometry topic is `/odom`, then the command looks like:
+```
+$ roslaunch smb_navigation navigate2d_ompl.launch odom_topic:=/odom
+```
+To check if the odometry topic is set correctly, check that you get this message in the terminal where you run the planner: `odom received!`.
+
 ## Specification of reference frames
 To use reference frames for planning that are different from the default ones, you need to specify them when launching the planner.  
 There are two options:
