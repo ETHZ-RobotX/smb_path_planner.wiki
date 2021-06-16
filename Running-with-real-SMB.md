@@ -5,4 +5,6 @@ Connect to the robot and start the state estimation and control pipeline. Once i
 $ roslaunch smb_navigation navigate2d_ompl.launch
 ```
 
-It is possible to use all the features described in the page about [running in simulation](https://github.com/VIS4ROB-lab/smb_path_planner/wiki/Running-in-simulation#advanced-usage).
+It is possible to:
+- Tune the planner via the `rqt_reconfigure` tool (`$ rosrun rqt_reconfigure rqt_reconfigure`);
+- Use all the features described in the page "[Running in simulation](https://github.com/VIS4ROB-lab/smb_path_planner/wiki/Running-in-simulation#advanced-usage)".
