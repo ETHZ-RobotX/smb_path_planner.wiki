@@ -9,9 +9,9 @@ To generate a global map usable by `move_base`, follow these steps:
 1. Navigate to: `$ cd smb_path_planner/smb_navigation/script`
 2. Make the script exectuable: `$ chomod +x pcd_to_gridmap.sh`
 3. Set the right value for the parameters in `pcd_to_gridmap.sh`:
-  - `resolution`: resolution of the output occupancy grid map (suggested range: `0.15 - 0.25`);
-  - `z_min`: minimum cut-off height of the input point cloud;
-  - `z_max`: maximum cut-off height of the input point cloud.
+   - `resolution`: resolution of the output occupancy grid map (suggested range: `0.15 - 0.25`);
+   - `z_min`: minimum cut-off height of the input point cloud;
+   - `z_max`: maximum cut-off height of the input point cloud.
 4. Run the script giving the path to the input file and the path of the output folder:
   ``` $ ./pcd_to_gridmap.sh <abs_path_to_pcd> <abs_path_output_folder> ```  
   To print the usage of the script: `$ ./pcd_to_gridmap.sh -h`
