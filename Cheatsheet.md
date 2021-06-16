@@ -12,8 +12,11 @@ To use the `move_base` global planner, run this launch file: `navigate_2d.launch
 ## Run planner with real SMB
 `$ roslaunch smb_navigation navigate2d_ompl.launch`
 
-## Run planner in other frames
-`roslaunch smb_navigation navigate2d_ompl.launch global_frame:=odom robot_base_frame:=base`
+## Specify odometry topic
+`$ roslaunch smb_navigation navigate2d_ompl.launch odom_topic:=/odom`
+
+## Specify reference frames
+`$ roslaunch smb_navigation navigate2d_ompl.launch global_frame:=odom robot_base_frame:=base`
 
 ## Use existing global map
   - Set the path to the map in the launch file (parameter `global_map`)
