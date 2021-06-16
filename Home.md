@@ -10,3 +10,6 @@ __Contact__: Luca Bartolomei, lbartolomei@ethz.ch
 * [Installation and Documentation](https://github.com/VIS4ROB-lab/smb_path_planner/wiki/Installation-and-Documentation)
 * [Running in simulation](https://github.com/VIS4ROB-lab/smb_path_planner/wiki/Running-in-simulation)
 * [Running with real SMB](https://github.com/VIS4ROB-lab/smb_path_planner/wiki/Running-with-real-SMB)
+
+# Cheatsheet
+To have a list of commands and configuration that can be used, take a look at the [Cheatsheet](https://github.com/VIS4ROB-lab/smb_path_planner/wiki/Cheatsheet).
