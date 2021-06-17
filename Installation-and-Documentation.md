@@ -24,8 +24,9 @@ Additional documentation can be found in the ROS Wiki:
 
 ## Structure of the code
 The `smb_path_planner` package is composed by these packages:
-* `smb_ompl_planner`: global planner for `move_base` based on the [OMPL library](http://ompl.kavrakilab.org/) for motion planning;
 * `smb_navigation`: package containing utilities, configurations and launch files for the planning with `move_base`;
+* `smb_navigation_scripts`: package containing utility scripts (e.g. point cloud processing; waypoint follower);
+* `smb_ompl_planner`: global planner for `move_base` based on the [OMPL library](http://ompl.kavrakilab.org/) for motion planning;
 * `smb_navigation_rviz`: package containing the RViz plugin to put a goal for the planner easily;
 * `traversability_layer`: custom `costmap_2d` implementation to incorporate traversability maps.
 
