@@ -1,6 +1,8 @@
 # Description
-Here we report the commands on how to create an occupancy grid usable for global planning starting from a `*.pcd` file created by the SLAM pipeline.
+Here we report the commands on how to create an occupancy grid usable for global planning starting from a `*.pcd` file created by the SLAM pipeline. 
 Notice that this pipeline is not fully automated yet, as some manual tuning and post-processing is necessary.
+
+Instead, if you want to create an occupancy map for a **Gazebo world**, have a look at [this repository](https://github.com/marinaKollmitz/gazebo_ros_2Dmap_plugin).
 
 # Pipeline
 A script to generate a global map from a `*.pcd` file is given in this repository (in `smb_path_planner/smb_navigation/script`). 
