@@ -7,7 +7,7 @@ Here we report all the main commands to run the planner with different configura
 
 # Main Commands
 ## Run planner in simulation
-`$ roslaunch smb_navigation navigate2d_ompl.launch sim:=true`
+`$ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=tracking_camera_odom`
 
 ## Run planner with real SMB
 `$ roslaunch smb_navigation navigate2d_ompl.launch`
