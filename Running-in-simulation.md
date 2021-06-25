@@ -6,11 +6,11 @@ $ roslaunch smb_gazebo sim.launch
 ```
 Once the simulation is started, start the local and global planners. If you want to use [OMPL-based](https://ompl.kavrakilab.org/) global planners, run:
 ```
-$ roslaunch smb_navigation navigate2d_ompl.launch sim:=true
+$ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=tracking_camera_odom
 ```
 Otherwise, to use a standard global planner from `move_base`, run:
 ```
-$ roslaunch smb_navigation navigate2d.launch sim:=true
+$ roslaunch smb_navigation navigate2d.launch sim:=true global_frame:=tracking_camera_odom
 ```  
 
 It is now time to give a goal to the planner. To send a global goal position there a set of different possibilities:
@@ -57,7 +57,7 @@ To use a global map:
 * Specify the path to the map in the launch file (change the parameter `global_map` to the `yaml` file of the map);
 * Run the planner specifying you want to use a global map for planning:
   ```
-  $ roslaunch smb_navigation navigate2d_ompl.launch sim:=true use_global_map:=true
+  $ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=tracking_camera_odom use_global_map:=true
   ```
 
 In this case, the global map uses only the map created offline. To update the map with laser scans, activate the `obstacle_layer` and the `inflation_layer` of the global costmap by using the `rqt_reconfigure` tool (`$ rosrun rqt_reconfigure rqt_reconfigure`).  
@@ -69,7 +69,7 @@ To automate missions, it is possible to specify a list of waypoints to follow. T
 
 To follow multiple waypoints, run this command:
 ```
-$ roslaunch smb_navigation navigate2d_ompl.launch sim:=true follow_waypoints:=true
+$ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=tracking_camera_odom follow_waypoints:=true
 ```
 
 The waypoints can be specified either as a `csv` file, or they can be set online using RViz.
