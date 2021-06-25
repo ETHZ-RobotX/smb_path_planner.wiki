@@ -21,7 +21,7 @@ To generate a global map usable by `move_base`, follow these steps:
   ``` $ ./pcd_to_gridmap.sh <abs_path_to_pcd> <abs_path_output_folder> ```  
   To print the usage of the script: `$ ./pcd_to_gridmap.sh -h`
 
-5. Follow the instructions on the terminal
+5. Follow the instructions on the terminal.
 6. After the script is done, a `*.pgm` and a `*.yaml` files are created in the specified output folder. The files can be used for global planning.
 7. Check that the origin field in the `*.yaml` file contains NaNs. If so, replace them with zeros.
 8. Check that the path to the map (`*.pgm` file) is specified correctly in the `*yaml` (relative paths work as well).
@@ -36,8 +36,8 @@ In this case, the file `compslam_map.pcd` generated in `smb_common/smb_slam` wil
 1. Start a `roscore` on your machine.
 2. In a terminal, navigate to: `$ cd smb_path_planner/smb_navigation/script`
 3. Run: `$ python3 pcd_to_grid_map_default_paths.py`
-4. Follow the instructions on the terminal
-5. After the script is done, a `*.pgm` and a `*.yaml` files are created in the specified output folder. The files can be used for global planning.
+4. Follow the instructions on the terminal.
+5. After the script is done, a `*.pgm` and a `*.yaml` files are created in the folder `smb_path_planner/smb_navigation/data/test`.
 6. Check that the origin field in the `*.yaml` file contains NaNs. If so, replace them with zeros.
 7. Check that the path to the map (`*.pgm` file) is specified correctly in the `*yaml` (relative paths work as well).
 
