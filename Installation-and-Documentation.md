@@ -15,6 +15,11 @@ If there are problems due to linking against `pthread` or `boost`, build with fo
 $ catkin build smb_path_planner --cmake-args -DBUILD_SHARED_LIBS=ON
 ```
 
+# Documentation
+
+## Path Planning Tutorial
+The slides of the path planning tutorial are available online [here](https://docs.google.com/presentation/d/1wrH-gTAJQq2iququ-cOHDCa6Z_HXRueYX-B6Pd9Bt50/edit).
+
 ## Additional documentation
 Additional documentation can be found in the ROS Wiki:
 * Documentation about `move_base` can be found [here](https://wiki.ros.org/move_base);
