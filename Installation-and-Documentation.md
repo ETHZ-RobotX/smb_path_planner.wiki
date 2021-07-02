@@ -18,7 +18,7 @@ $ catkin build smb_path_planner --cmake-args -DBUILD_SHARED_LIBS=ON
 # Documentation
 
 ## Path Planning Tutorial
-The slides of the path planning tutorial are available online [here](https://docs.google.com/presentation/d/1wrH-gTAJQq2iququ-cOHDCa6Z_HXRueYX-B6Pd9Bt50/edit).
+The slides of the path planning tutorial are available online [here](). Link will be activated before the tutorial on 6.07.2021.
 
 ## Additional documentation
 Additional documentation can be found in the ROS Wiki:
