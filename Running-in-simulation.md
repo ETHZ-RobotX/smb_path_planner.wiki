@@ -51,7 +51,7 @@ $ roslaunch smb_navigation navigate2d_ompl.launch global_frame:=odom robot_base_
 To check if the reference frames are set correctly, check that both the global costmap and the local costmap look reasonable in RViz.
 
 ## Use pre-existing global maps
-If an existing global map is available, it makes sense to use it for global planning. The global planner can accept maps are in the format specified [here](https://wiki.ros.org/map_server#Map_format). In [this section](https://github.com/VIS4ROB-lab/smb_path_planner/wiki/Global-map-creation) you can find the instructions on how to generate such maps.
+If an existing global map is available, it makes sense to use it for global planning. The global planner can accept maps are in the format specified [here](https://wiki.ros.org/map_server#Map_format). In [this section](Global-map-creation) you can find the instructions on how to generate such maps.
 
 To use a global map:
 * Specify the path to the map in the launch file (change the parameter `global_map` to the `yaml` file of the map);

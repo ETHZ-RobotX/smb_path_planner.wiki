@@ -1,5 +1,5 @@
 # Brief Description
-Here we report all the main commands to run the planner with different configurations. Refer to the "[Running in simulation](https://github.com/VIS4ROB-lab/smb_path_planner/wiki/Running-in-simulation)" page for the descriptions of the commands.
+Here we report all the main commands to run the planner with different configurations. Refer to the "[Running in simulation](Running-in-simulation)" page for the descriptions of the commands.
 
 **Note**: These commands can be used both in simulation (with the flag `sim:=true`) and on the real SMB; combinations of the following commands can also be used.
 
