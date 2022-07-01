@@ -18,7 +18,7 @@ $ catkin build smb_path_planner --cmake-args -DBUILD_SHARED_LIBS=ON
 # Documentation
 
 ## Path Planning Tutorial
-The slides of the path planning tutorial for the 2022 summer school can found [here](https://docs.google.com/presentation/d/1SIZkOv5EcxKiCPJMOcYGV5KUOrF50aDr20GBRTD7JPU/edit?usp=sharing).
+The slides of the path planning tutorial for the 2022 summer school can found [here](https://docs.google.com/presentation/d/1SIZkOv5EcxKiCPJMOcYGV5KUOrF50aDr20GBRTD7JPU/edit?usp=sharing) ([PDF version](https://github.com/ETHZ-RobotX/smb_path_planner/blob/master/docs/Path%20Planning%20Tutorial%20-%20Summer%20School%202022.pdf)).
 
 ## Additional documentation
 Additional documentation can be found in the ROS Wiki:
