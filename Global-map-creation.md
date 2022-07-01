@@ -17,7 +17,7 @@ To generate a global map usable by `move_base`, follow these steps:
    - `resolution`: resolution of the output occupancy grid map (suggested range: `0.15 - 0.25`);
    - `z_min`: minimum cut-off height of the input point cloud;
    - `z_max`: maximum cut-off height of the input point cloud.
-4. Run the script giving the path to the input file and the path of the output folder:  
+4. Run the script giving the path to the input file and the path of the output folder (the optional flag `run_rviz` has to be either `true` or `false`):  
   ``` $ ./pcd_to_gridmap.sh <abs_path_to_pcd> <abs_path_output_folder> <run_rviz>```  
   To print the usage of the script: `$ ./pcd_to_gridmap.sh -h`
 
