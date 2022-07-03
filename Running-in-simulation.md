@@ -2,7 +2,7 @@
 
 First, Navigate to you catkin workspace and source it. Then, start the simulation in Gazebo and RViz, by running:
 ```
-$ roslaunch smb_gazebo sim.launch
+$ roslaunch smb_gazebo sim.launch world:=planner_tutorial launch_gazebo_gui:=true
 ```
 Once the simulation is started, start the local and global planners. If you want to use [OMPL-based](https://ompl.kavrakilab.org/) global planners, run:
 ```
