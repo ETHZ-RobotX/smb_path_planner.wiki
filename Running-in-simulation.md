@@ -2,7 +2,7 @@
 
 First, Navigate to you catkin workspace and source it. Then, start the simulation in Gazebo and RViz, by running:
 ```
-$ roslaunch smb_gazebo sim.launch world:=planner_tutorial launch_gazebo_gui:=true
+$ roslaunch smb_gazebo sim.launch tracking_camera:=true world:=planner_tutorial launch_gazebo_gui:=true
 ```
 Once the simulation is started, start the local and global planners. If you want to use [OMPL-based](https://ompl.kavrakilab.org/) global planners, run:
 ```
@@ -16,7 +16,9 @@ $ roslaunch smb_navigation navigate2d.launch sim:=true global_frame:=tracking_ca
 It is now time to give a goal to the planner. To send a global goal position there a set of different possibilities:
 * Set a goal with the planning panel and press the button `Start Planning`;
 * Use RViz direcly by using the button `2D Nav Goal` and setting the goal pose;
-* Publish directly on the topic `/move_base_simple/goal`.  
+* Publish directly on the topic `/move_base_simple/goal`. 
+
+Make sure that the goal is given in the `tracking_camera_odom` frame.
 
 # Tuning
 It is possible to change some of the parameters online by using the `rqt_reconfigure` tool (`$ rosrun rqt_reconfigure rqt_reconfigure`), such as:
@@ -54,7 +56,7 @@ To check if the reference frames are set correctly, check that both the global c
 If an existing global map is available, it makes sense to use it for global planning. The global planner can accept maps are in the format specified [here](https://wiki.ros.org/map_server#Map_format). In [this section](Global-map-creation) you can find the instructions on how to generate such maps.
 
 To use a global map:
-* Specify the path to the map in the launch file (change the parameter `global_map` to the `yaml` file of the map);
+* Specify the path to the map. Similar to before this can be done either in the launch file (change the parameter `global_map` to the `yaml` file of the map) or in the command line (set the `global_map` argument to the global path including the name of the map);
 * Run the planner specifying you want to use a global map for planning:
   ```
   $ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=tracking_camera_odom use_global_map:=true
@@ -84,7 +86,7 @@ This tool makes a lot of sense if used in combination with a global occupancy ma
 
 ## Running with traversability estimation
 **Note**: This component has not been fully tested yet!  
-**Note**: In other to use this feature, make sure that the `traversability_estimation` package is installed ([link](https://github.com/leggedrobotics/traversability_estimation#installation)).
+**Note**: In order to use this feature, make sure that the `traversability_estimation` package is installed ([link](https://github.com/leggedrobotics/traversability_estimation#installation)).
 
 Start the simulation as in the previous case, and then run:
 ```
