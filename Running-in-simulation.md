@@ -57,7 +57,11 @@ If an existing global map is available, it makes sense to use it for global plan
 
 To use a global map:
 * Specify the path to the map. Similar to before this can be done either in the launch file (change the parameter `global_map` to the `yaml` file of the map) or in the command line (set the `global_map` argument to the global path including the name of the map);
-* Run the planner specifying you want to use a global map for planning:
+* Run the planner specifying you want to use a global map for planning. Also, specify a map frame that aligns the global map correctly:
+```
+  $ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=world_graph_msf use_global_map:=true map_frame:=map_graph_msf
+  ```
+* If no map frame (which corresponds to the origin of the global map) is available, the global_frame must coincide with the global map origin for the global map to align well:
   ```
   $ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=tracking_camera_odom use_global_map:=true
   ```
