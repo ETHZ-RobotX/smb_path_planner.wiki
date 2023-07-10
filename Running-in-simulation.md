@@ -60,11 +60,11 @@ To use a global map:
 * Run the planner specifying you want to use a global map for planning. Also, specify a map frame that aligns the global map correctly:
 ```
   $ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=world_graph_msf use_global_map:=true map_frame:=map_graph_msf
-  ```
+```
 * If no map frame (which corresponds to the origin of the global map) is available, the global_frame must coincide with the global map origin for the global map to align well:
-  ```
+```
   $ roslaunch smb_navigation navigate2d_ompl.launch sim:=true global_frame:=tracking_camera_odom use_global_map:=true
-  ```
+```
 
 In this case, the global map uses only the map created offline. To update the map with laser scans, activate the `obstacle_layer` and the `inflation_layer` of the global costmap by using the `rqt_reconfigure` tool (`$ rosrun rqt_reconfigure rqt_reconfigure`).  
 
